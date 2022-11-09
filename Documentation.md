@@ -1,4 +1,4 @@
-This page will be used to post relevant documentation for the use of the Solex_ser_recond_EN software. 
+This page will be used to post relevant documentation for the use of the Solex_ser_recon_EN software. 
 
 
 [SHG stacking workflow.pdf](https://github.com/thelondonsmiths/Solex_ser_recon_EN/files/9626497/SHG.stacking.workflow.pdf)
