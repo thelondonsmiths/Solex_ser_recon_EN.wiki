@@ -1,0 +1,3 @@
+**The software GUI**
+
+![SHG software GUI](https://user-images.githubusercontent.com/13508665/200716536-d59dde5f-7402-4ea9-af38-9eed18ad42be.JPG)
