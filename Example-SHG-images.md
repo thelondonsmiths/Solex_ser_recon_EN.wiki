@@ -1,0 +1,17 @@
+![110822-Ha-3-720mm-2400g-stack-11](https://user-images.githubusercontent.com/13508665/208107593-88971c8e-5c75-4323-82d3-b3eb125fea42.jpg)
+**H-alpha 11 August 2022**
+
+![Ca-H 060822](https://user-images.githubusercontent.com/13508665/208107900-444416d4-2ace-4550-bc10-4386f1cf0b41.JPG)
+**Ca-H 6 August 2022**
+
+![070822-Hb-Ha-720mm-2400g-stacked](https://user-images.githubusercontent.com/13508665/208108195-9cb9aad1-f00a-4e1f-96d6-677b09ad6dd7.jpg)
+**H-beta (left) and H-alpha (right), 7 August 2022**
+
+![140722-Ha-700mm-stack-5-20_tightcrop](https://user-images.githubusercontent.com/13508665/208108622-376b85ee-f80e-4408-8cde-fcddd88174ff.jpg)
+**H-alpha 14 July 2022**
+
+![110722-Ha-stack-10-26_crop](https://user-images.githubusercontent.com/13508665/208108940-cfde12a2-2295-4733-8bfc-03916e270837.jpg)
+**H-alpha 11 July 2022**
+
+![110822-Ha-3-720mm-2400g-stack-11_prom](https://user-images.githubusercontent.com/13508665/208109299-7ef13147-9e8e-48d6-b6c0-1bc203f7d0af.jpg)
+**H-alpha 11 August 2022**
