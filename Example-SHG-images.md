@@ -15,3 +15,6 @@
 
 ![110822-Ha-3-720mm-2400g-stack-11_prom](https://user-images.githubusercontent.com/13508665/208109299-7ef13147-9e8e-48d6-b6c0-1bc203f7d0af.jpg)
 **H-alpha 11 August 2022**
+
+![020323-Ha-720mm-3_25-stack6](https://user-images.githubusercontent.com/13508665/225788424-8feed7d4-4a2d-4f09-a5ee-bb0d8a159338.jpg)
+**H-alpha 2 March 2023**
