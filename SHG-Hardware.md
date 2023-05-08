@@ -6,9 +6,16 @@
 
 ![1557](https://user-images.githubusercontent.com/13508665/200712539-68976285-e10c-4515-b07e-01a2dab50bd9.jpg)
 
+![1728](https://user-images.githubusercontent.com/13508665/236873387-02b4600d-dc02-4401-ab6e-839b60bbd9ea.jpg)
+
 **Below is another example of an SHG spectrometer, based on the Solex design, but made of foamboard instead of 3D-printed plastic:**
 
 ![1597-annotated](https://user-images.githubusercontent.com/13508665/206481750-2511ad4f-9255-4d13-ba6d-0d42cb343f04.jpg)
+
+**The foamboard mounted on a Skywatcher 80ED f7.5 refractor:**
+
+![1737](https://user-images.githubusercontent.com/13508665/236873572-3d8e418c-5170-40da-a491-150f5d9fab05.jpg)
+
 
 **The foamboard spectrometer with the top lid in place:**
 
