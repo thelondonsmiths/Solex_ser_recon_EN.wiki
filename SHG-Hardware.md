@@ -16,7 +16,6 @@
 
 ![1737](https://user-images.githubusercontent.com/13508665/236873572-3d8e418c-5170-40da-a491-150f5d9fab05.jpg)
 
-
-**The foamboard spectrometer with the top lid in place:**
+**The foamboard spectrometer showing the grating adjustment screws and the camera helical focuser:**
 
 ![1590-annotated](https://user-images.githubusercontent.com/13508665/206481788-ed04565c-955d-41f8-a559-e33b07b8c815.jpg)
