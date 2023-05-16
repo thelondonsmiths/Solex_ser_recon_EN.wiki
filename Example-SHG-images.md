@@ -21,3 +21,6 @@
 
 ![160523-Ha-Hb-L](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/d253e148-82d6-4695-b627-b52844681f05)
 **H-alpha SHG (left) and H-beta SHG (middle), Continuum non-SHG (right) 16 May 2023**
+
+![160523-Ha-3-stack11](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/bcc8b067-1629-4503-96e2-79e47fae2e93)
+**H-alpha 16 May 2023**
