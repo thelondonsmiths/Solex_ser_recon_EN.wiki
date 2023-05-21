@@ -24,3 +24,7 @@
 
 ![160523-Ha-3-stack11](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/bcc8b067-1629-4503-96e2-79e47fae2e93)
 **H-alpha 16 May 2023**
+
+![210523-CaH-5-stack9](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/883c4ab6-0cf1-4e07-861a-3c6a3dca0d93)
+**Ca-H 21 May 2023**
+
