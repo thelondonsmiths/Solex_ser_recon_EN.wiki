@@ -29,7 +29,7 @@
 **Ca-H 21 May 2023**
 
 ![210523-CaH-5-protus-stack9-invert](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/5b94fff8-ccca-47e0-a545-f7f502202f25)
-**Ca-H 21 May 2023 inverted**
+**Ca-H inverted 21 May 2023**
 
 ![210523-Hb-7-stack12](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/308e41d6-93cd-4c60-b5f5-16c13ad409de)
 **H-beta 21 May 2023**
@@ -38,4 +38,13 @@
 **H-alpha 21 May 2023**
 
 ![210523-Ha-3-stack16-invert](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/e3327386-cd51-4a8f-8307-fed46ed32590)
-**H-alpha 21 May 2023 inverted**
+**H-alpha inverted 21 May 2023**
+
+![040623-Ha-106mm-Hb-90mm-CaH-72mm](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/a0583187-0aaa-4138-8847-adfd59c8728d)
+**H-alpha, H-beta, Ca-H 4 June 2023**
+
+![040623-Ha-106mm-stack20](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/28434dce-1ead-4c25-9449-e39fa3e9f657)
+**H-alpha 4 June 2023**
+
+![040623-Ha-106mm-stack20-inverted](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/611a49a0-539c-4cb2-833c-67f139ecd7d0)
+**H-alpha inverted 4 June 2023**
