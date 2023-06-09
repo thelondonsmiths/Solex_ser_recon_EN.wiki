@@ -48,3 +48,12 @@
 
 ![040623-Ha-106mm-stack20-inverted](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/611a49a0-539c-4cb2-833c-67f139ecd7d0)
 **H-alpha inverted 4 June 2023**
+
+![090623-Ha-Hb-Hg-Hd-80mm](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/4d47e522-a784-40b7-a290-16c51f14c87d)
+**H-alpha, H-beta, H-gamma, H-delta 9 June 2023**
+
+![090623-Ha-80mm-stack7-crop](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/cb65d9da-c2fb-43fc-8466-c8ece3e5cc6e)
+**H-alpha 9 June 2023**
+
+![090623-Hb-80mm-stack8-crop](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/c46cb9bc-e848-46e0-91b8-f83fa301705e)
+**H-beta 9 June 2023**
