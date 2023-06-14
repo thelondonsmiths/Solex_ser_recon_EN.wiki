@@ -72,3 +72,6 @@
 
 ![130623-Ha-1-106mm-stack17-invert-crop](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/809a8e14-8cda-4cef-bf24-1deaf98e332a)
 **H-alpha inverted 13 June 2023**
+
+![130623-Hb-and-Ha-shift-+7](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/c3cd78b9-0d3d-4e54-8eb9-7458ab3ddaf4)
+**H-beta (left) and H-alpha shifted 0.36 angstrom to the red (right). 13 June 2023**
