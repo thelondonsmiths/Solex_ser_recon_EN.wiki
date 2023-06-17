@@ -78,3 +78,12 @@
 
 ![130623-Hb-and-Ha-shift-+7](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/c3cd78b9-0d3d-4e54-8eb9-7458ab3ddaf4)
 **H-beta (left) and H-alpha shifted 0.36 angstrom to the red (right). 13 June 2023**
+
+![060623-Ha-1-106mm-stack20](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/589359f6-819d-4d2b-b739-aac8b1c7eed6)
+**H-alpha 16 June 2023**
+
+![060623-Ha-1-106mm-stack20-invert](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/26a7d782-fa5e-4981-9b1a-c6f095f64b4a)
+**H-alpha inverted 16 June 2023**
+
+![060623-Ha-1-106mm-stack20-invert-crop](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/d2e71e57-5597-46f9-b89f-68b2e6b9987f)
+**H-alpha inverted 16 June 2023**
