@@ -87,3 +87,6 @@
 
 ![160623-CaH-4-stack12-72mm](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/21b0e4b2-55bf-479d-a05e-38b433cf0a40)
 **Ca-H 16 June 2023**
+
+![160623-Ha-1-106mm-shit+8-stack20](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/82830c6b-650c-4be4-8de1-933188b935a7)
+**H-alpha shifted 0.42 angstrom to the red, 16 June 2023**
