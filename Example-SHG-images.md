@@ -84,3 +84,6 @@
 
 ![060623-Ha-1-106mm-stack20-invert-crop](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/d2e71e57-5597-46f9-b89f-68b2e6b9987f)
 **H-alpha inverted 16 June 2023**
+
+![160623-CaH-4-stack12-72mm](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/21b0e4b2-55bf-479d-a05e-38b433cf0a40)
+**Ca-H 16 June 2023**
