@@ -1,4 +1,4 @@
-**The SHG spectrometer used to acquire data for the images. It uses Asahi Pentax lenses and a 50mmx50mm grating:**
+**The SHG spectrometer used to acquire data for the images. It uses Pentax Super Takumar lenses and a 50mmx50mm grating:**
 
 ![1573](https://user-images.githubusercontent.com/13508665/200712187-16a37da7-4d8c-406a-92b3-9e074118d69b.jpg)
 
@@ -15,3 +15,7 @@
 **Camera and lens mounted on dovetail with rotating 50mm square diffraction grating:**
 
 ![1802](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/7d8045d2-adf6-4872-8506-4146ed3ee855)
+
+**Chrome on quartz slit mounted at focal point of Pentax Super Takumar lens to act as the SHG collimator:**
+
+![1804](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/475e94a9-c04c-442d-af21-434d8276879f)
