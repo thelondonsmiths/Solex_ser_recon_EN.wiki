@@ -12,3 +12,6 @@
 
 ![1737](https://user-images.githubusercontent.com/13508665/236873572-3d8e418c-5170-40da-a491-150f5d9fab05.jpg)
 
+**Camera and lens mounted on dovetail with rotating 50mm square diffraction grating:**
+
+![1802](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/7d8045d2-adf6-4872-8506-4146ed3ee855)
