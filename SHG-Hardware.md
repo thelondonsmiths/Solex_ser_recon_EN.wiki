@@ -12,4 +12,3 @@
 
 ![1737](https://user-images.githubusercontent.com/13508665/236873572-3d8e418c-5170-40da-a491-150f5d9fab05.jpg)
 
-![1739](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/5c75f552-6779-4d44-b9db-5d9a8d2516d0)
