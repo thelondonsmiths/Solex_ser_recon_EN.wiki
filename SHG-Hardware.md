@@ -12,7 +12,11 @@
 
 **The foamboard SHG mounted on a Skywatcher 80ED f7.5 refractor:**
 
-![1737](https://user-images.githubusercontent.com/13508665/236873572-3d8e418c-5170-40da-a491-150f5d9fab05.jpg)
+![1849](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/19abd102-7fe5-4b64-81a6-2080654a7361)
+
+![1842](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/a31f62aa-36bc-406b-8561-c2deee982642)
+
+![1844](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/dc3e837f-ab96-45bd-bcf2-3aefe1f7cd9f)
 
 **Camera and lens mounted on dovetail with rotating 50mm square diffraction grating:**
 
