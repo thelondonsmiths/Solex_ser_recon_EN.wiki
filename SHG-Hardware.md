@@ -8,6 +8,8 @@
 
 ![1728](https://user-images.githubusercontent.com/13508665/236873387-02b4600d-dc02-4401-ab6e-839b60bbd9ea.jpg)
 
+![1856](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/3886f4cd-d82c-4257-b9c0-f6d06e147273)
+
 **The foamboard SHG mounted on a Skywatcher 80ED f7.5 refractor:**
 
 ![1737](https://user-images.githubusercontent.com/13508665/236873572-3d8e418c-5170-40da-a491-150f5d9fab05.jpg)
