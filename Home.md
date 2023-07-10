@@ -1,6 +1,6 @@
 The process which the software performs we will typically refer to as SHG reconstruction.
 
-**The software GUI for v4.0**
+**The software user interface**
 ![UI english](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/c32397ac-e42d-444e-b586-e528d53b7796)
 
 **Portion of an H-alpha spectral line:**
