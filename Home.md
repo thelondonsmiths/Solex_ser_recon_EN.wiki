@@ -1,6 +1,6 @@
 The process which the software performs we  typically refer to as solar disk reconstruction.
 
-**The software user interface**
+**The software user interface:**
 ![UI english](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/c32397ac-e42d-444e-b586-e528d53b7796)
 
 **Portion of an H-alpha spectral line:**
