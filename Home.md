@@ -8,3 +8,6 @@ The process which the software performs we  typically refer to as solar disk rec
 
 **Polynomial line fitting of a Ca-H spectral line:**
 ![100617_spectral_line_new](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/9df71a79-7e40-40a5-9335-042258020e5e)
+
+**Presentation on Spectroheliograph**
+[How to SHG slides.pptx](https://github.com/thelondonsmiths/Solex_ser_recon_EN/files/12050762/How.to.SHG.slides.pptx)
