@@ -1,4 +1,4 @@
-The process which the software performs we  typically refer to as solar disk reconstruction.
+The software performs a process that we typically refer to as solar disk reconstruction.
 
 **Presentation on spectroheliograph usage:**
 [How to SHG slides.pptx](https://github.com/thelondonsmiths/Solex_ser_recon_EN/files/12050762/How.to.SHG.slides.pptx)
