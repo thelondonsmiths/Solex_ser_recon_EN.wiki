@@ -1,7 +1,10 @@
 The process which the software performs we  typically refer to as solar disk reconstruction.
 
 **The software user interface:**
-![UI english](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/c32397ac-e42d-444e-b586-e528d53b7796)
+![v4 1 GUI](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/ba0d7639-8943-42ea-93e1-9f183891b642)
+
+**Continuous processing "live view" mode:**
+![continuous processing mode](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/bfe42e94-1e6e-4e34-af69-ddb1a952b3c6)
 
 **Portion of an H-alpha spectral line:**
 ![040623 084234 Ha](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/a215b410-6451-432d-98a7-f630abb84997)
