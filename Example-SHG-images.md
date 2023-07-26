@@ -114,3 +114,9 @@
 
 ![070723-CaH-72mm-stack9-invert](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/a3bccecb-e11d-410a-bd50-91ccd7897d7f)
 **Ca-H 7 July 2023, inverted**
+
+![260723-Ha-2-106mm-stack14](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/207463d8-0911-4379-854d-a1884eb35559)
+**H-alpha 26 July 2023**
+
+![260723-CaH-3-72mm-stack14](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/62d3744a-16ef-4293-90ae-bd5600ccee62)
+**Ca-H 26 July 2023**
