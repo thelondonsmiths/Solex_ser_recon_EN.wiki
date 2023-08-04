@@ -26,7 +26,8 @@
 
 ![1804](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/475e94a9-c04c-442d-af21-434d8276879f)
 
-**Updated foamboard SHG Skywatcher 80ED f7.5 refractor:**
+**Updated foamboard SHG on Skywatcher 80ED f7.5 refractor:**
+
 ![1886](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/a6fa27f7-6525-46db-99e3-6eae7ed6b117)
 
 ![1887](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/76325620-80ca-4c56-8bac-2d056468ccb6)
