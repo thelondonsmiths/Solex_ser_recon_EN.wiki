@@ -9,6 +9,9 @@ The software performs a process that we typically refer to as solar disk reconst
 **Continuous processing "live view" mode:**
 ![continuous processing mode](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/bfe42e94-1e6e-4e34-af69-ddb1a952b3c6)
 
+**Continuous processing during image capture:**
+![SHG v4 1 continuous detect mode](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/35652e4f-3a94-489a-9e01-2724e7d84a01)
+
 **Portion of an H-alpha spectral line:**
 ![040623 084234 Ha](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/a215b410-6451-432d-98a7-f630abb84997)
 
