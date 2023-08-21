@@ -18,3 +18,5 @@ The software performs a process that we typically refer to as solar disk reconst
 **Polynomial line fitting of a Ca-H spectral line:**
 ![100617_spectral_line_new](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/9df71a79-7e40-40a5-9335-042258020e5e)
 
+**Demonstration of the "Pixel Offset Live" feature using the H-alpha line:**
+![H-alpha pixel offset](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/348c70c5-8837-4e69-a3a6-0fadfc7b23d4)
