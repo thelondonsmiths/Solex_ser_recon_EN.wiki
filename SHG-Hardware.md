@@ -31,3 +31,11 @@
 ![1886](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/a6fa27f7-6525-46db-99e3-6eae7ed6b117)
 
 ![1887](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/76325620-80ca-4c56-8bac-2d056468ccb6)
+
+**Skywatcher 80ED f7.5 refractor using dovetail SHG construction, like the 106mm APO triplet:**
+
+![1960](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/955d5ed9-8b12-4878-8dd8-a991fd01ee21)
+
+![1962](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/dadc54ad-2e51-4767-9bfe-68f44cf69745)
+
+![1963](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/5707b0b5-6af5-437d-a56f-f682e93b6ef8)
