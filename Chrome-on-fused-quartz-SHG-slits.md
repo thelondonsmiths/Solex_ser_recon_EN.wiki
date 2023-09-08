@@ -8,3 +8,4 @@
 
 ![1668](https://user-images.githubusercontent.com/13508665/236874974-1d3bf82b-adff-4129-9049-bf50ab9c0e36.jpg)
 
+![0864](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/0bd4a2ec-52d4-4f31-8174-2919cba6c7d1)
