@@ -153,3 +153,12 @@
 
 ![270823-093014-CaH-protus](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/db3f8936-25ca-43d9-b372-aa948403ad29)
 **Ca-H prominences 27 August 2023**
+
+![090923-Ha-106mm-stack19](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/5d83bfc9-cf7e-4216-847f-a187c1c191e0)
+**H-alpha 9 Sept 2023**
+
+![090923-CaK-3-72mm-stack14](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/c398df47-005e-4745-9e2a-b9c07996546f)
+**Ca-K 9 Sept 2023**
+
+![090923-Hb-90mm-stack15](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/02894242-92a5-40a0-aebc-af8fd887eab2)
+**H-beta 9 Sept 2023**
