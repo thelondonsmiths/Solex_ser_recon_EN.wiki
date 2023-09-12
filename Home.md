@@ -20,3 +20,4 @@ The software performs a process that we typically refer to as solar disk reconst
 
 **Demonstration of the "Pixel Offset Live" feature using the H-alpha line:**
 ![Ha shift blue 8](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/82179493-7bf9-4c62-a98f-7b3d571a8219)
+![Ha pixel shift Hb](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/ef987f52-5909-4e05-b38c-0ad3112b2813)
