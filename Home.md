@@ -4,8 +4,7 @@ The software performs a process that we typically refer to as solar disk reconst
 [How to SHG slides.pptx](https://github.com/thelondonsmiths/Solex_ser_recon_EN/files/12050762/How.to.SHG.slides.pptx)
 
 **The software user interface:**
-![SHG main v4 3](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/4268031c-7dca-4357-ae20-b69f80ab1065)
-
+![SHG v4 3](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/7a3f69a0-be7a-418f-8295-d487a9327965)
 
 **Continuous processing "live view" mode:**
 ![continuous processing mode](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/bfe42e94-1e6e-4e34-af69-ddb1a952b3c6)
