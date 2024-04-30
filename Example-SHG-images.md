@@ -177,3 +177,6 @@
 
 ![210923-CaH-72mm-stack8](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/b6eec34f-16db-45de-b5a6-d1cc2f97110b)
 **Ca-H 21 Sept 2023**
+
+![CaH-66mm-Ha-80mm-300424](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/f7d6c79f-e662-4a3b-97ce-fbb39c049fc0)
+**Ca-H (left) and H-alpha (right) 30 April 2024**
