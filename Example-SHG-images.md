@@ -180,3 +180,12 @@
 
 ![CaH-66mm-Ha-80mm-300424](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/f7d6c79f-e662-4a3b-97ce-fbb39c049fc0)
 **Ca-H (left) and H-alpha (right) 30 April 2024**
+
+![CaK-2-600mm-3600g](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/c9eb19ea-0889-4dbe-8a1b-d91a9a827a94)
+**Ca-K 5 May 2024**
+
+![Ha-106mm-CaH-72mm-070524](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/a7642544-af0e-435b-a76c-0d5d2d70068d)
+**H-alpha (left) and Ca-H (right) 7 May 2024**
+
+![Ha-106mm-070524-invert-crop](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/9db11207-7223-45a6-b230-a6b8b2fb98e9)
+**H-alpha inverted 7 May 2024**
