@@ -9,3 +9,6 @@
 
 ![Ha-106mm-070524-invert-crop](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/9db11207-7223-45a6-b230-a6b8b2fb98e9)
 **H-alpha inverted 7 May 2024**
+
+![Ca-IR-80mm-Ca-H-72mm-070524](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/95635121-1452-47f3-9319-24f0e0351512)
+**Ca-IR (left) and Ca-H (right) 7 May 2024**
