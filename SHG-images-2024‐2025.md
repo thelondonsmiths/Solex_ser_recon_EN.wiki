@@ -13,17 +13,20 @@
 ![Ca-IR-80mm-Ca-H-72mm-070524](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/95635121-1452-47f3-9319-24f0e0351512)
 **Ca-IR (left) and Ca-H (right) 7 May 2024**
 
-
+![Ha-106mm-190325-stack12-crop-invert](https://github.com/user-attachments/assets/49639ae8-f786-4f1c-bf3e-ed1632605a76)
 **H-alpha inverted 19 March 2025**
 
+![Ha-106mm-200325-stack19-crop-invert](https://github.com/user-attachments/assets/46325299-f53a-4fa0-8f72-0a5b8f5e2d1f)
+**H-alpha inverted 20 March 2025**
 
+![Ha-106mm-190325-stack12](https://github.com/user-attachments/assets/1504bbe0-fe55-4182-8951-b69b66f4d474)
+**H-alpha 19 March 2025**
+
+![Ha-106mm-200325-stack19](https://github.com/user-attachments/assets/c4e85ca8-33f1-4d60-a199-5496ab0717c3)
 **H-alpha 20 March 2025**
 
-
+![Ha-106mm-200325-stack19-crop](https://github.com/user-attachments/assets/ae8f929b-7332-484e-af30-984795b081b3)
 **H-alpha 20 March 2025**
 
 ![CaH-106mm-200325-stack12](https://github.com/user-attachments/assets/47ccb079-4bc8-4632-a04e-75a9281a6bdf)
 Ca-H 20 March 2025
-
-
-
