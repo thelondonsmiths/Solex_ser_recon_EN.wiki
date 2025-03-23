@@ -12,3 +12,18 @@
 
 ![Ca-IR-80mm-Ca-H-72mm-070524](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/95635121-1452-47f3-9319-24f0e0351512)
 **Ca-IR (left) and Ca-H (right) 7 May 2024**
+
+
+**H-alpha inverted 19 March 2025**
+
+
+**H-alpha 20 March 2025**
+
+
+**H-alpha 20 March 2025**
+
+![CaH-106mm-200325-stack12](https://github.com/user-attachments/assets/47ccb079-4bc8-4632-a04e-75a9281a6bdf)
+Ca-H 20 March 2025
+
+
+
