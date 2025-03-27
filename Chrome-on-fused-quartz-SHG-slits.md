@@ -1,6 +1,7 @@
 **Technical specifications of the chrome on fused quartz slits used in the SHG spectrometer:**
 
 [Chrome on Fused Quartz SHG Slits -- Overview and Specifications 18-05-2023.pdf](https://github.com/thelondonsmiths/Solex_ser_recon_EN/files/11509944/Chrome.on.Fused.Quartz.SHG.Slits.--.Overview.and.Specifications.18-05-2023.pdf)
+
 [Chrome on Fused Quartz Slits v2 (27-03-2025).pdf](https://github.com/user-attachments/files/19478125/Chrome.on.Fused.Quartz.Slits.v2.27-03-2025.pdf)
 
 
