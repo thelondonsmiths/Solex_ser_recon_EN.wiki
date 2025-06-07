@@ -29,4 +29,25 @@
 **H-alpha 20 March 2025**
 
 ![CaH-106mm-200325-stack12](https://github.com/user-attachments/assets/47ccb079-4bc8-4632-a04e-75a9281a6bdf)
-Ca-H 20 March 2025
+**Ca-H 20 March 2025**
+
+![Ha-2-106mm-300425-stack12](https://github.com/user-attachments/assets/76b355ed-be12-46eb-8323-8d7525968fcb)
+**H-alpha 30 April 2025**
+
+![Hb-90mm-300425-stack17](https://github.com/user-attachments/assets/0d58edd7-54a2-418c-9698-d5131a1e9ced)
+**H-beta 30 April 2025**
+
+![Ha-2-106mm-300425-stack12-rotate-crop-invert](https://github.com/user-attachments/assets/8758a0b9-e992-4da8-aa38-905fd1ee484e)
+**H-alpha rotated 30 April 2025**
+
+![100525-Ha-4-106mm-9u-stack20](https://github.com/user-attachments/assets/968ddb56-8a3f-4172-8080-07d11879b30d)
+**H-alpha 10 May 2025**
+
+![100525-Ha-4-106mm-9u-stack20-crop-invert](https://github.com/user-attachments/assets/a9c31990-f2c9-4dff-8362-af3384bab2b2)
+**H-alpha inverted 10 May 2025**
+
+![100525-CaH-6-72mm-9u-stack14](https://github.com/user-attachments/assets/4794f521-073d-4897-bd19-31251d0e889e)
+**Ca-H 10 May 2025**
+
+![140525-Ha-106mm-Hb-90mm](https://github.com/user-attachments/assets/313f9fcf-a065-4aa3-b340-210b3a5b80cb)
+**H-alpha (left) and H-beta (left) 14 May 2024**
