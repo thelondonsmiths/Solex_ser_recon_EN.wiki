@@ -50,4 +50,4 @@
 **Ca-H 10 May 2025**
 
 ![140525-Ha-106mm-Hb-90mm](https://github.com/user-attachments/assets/313f9fcf-a065-4aa3-b340-210b3a5b80cb)
-**H-alpha (left) and H-beta (right) 14 May 2024**
+**H-alpha (left) and H-beta (right) 14 May 2025**
