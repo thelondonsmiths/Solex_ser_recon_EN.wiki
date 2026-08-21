@@ -16,4 +16,3 @@
 ![02110](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/dfdee472-f5d2-4063-a2df-ed6d9149609f)
 
 ![0865](https://github.com/thelondonsmiths/Solex_ser_recon_EN/assets/13508665/f2793473-86b5-49f0-a60e-1073ed9782cb)
-
